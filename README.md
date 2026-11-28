@@ -16,9 +16,9 @@
 
 - 🌱 Expanding my skills with **React & LWC**
 
-- 🤝 Seeking expertise in **LWC + SOQL + APEX**
+- 🤝 Seeking expertise in **Artificial Intelligence & Machine Learning**
 
-- 💬 Feel free to ask me about **APEX**
+- 💬 Feel free to ask me about **Machine Learning**
 
 - 📫 You can reach me at **iampremshandilya@gmail.com**
 
