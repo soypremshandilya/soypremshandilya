@@ -10,7 +10,7 @@
 
 
 
-<p align="left"> <a href="https://twitter.com/ayushsi58964180" target="_blank"><img src="https://img.shields.io/twitter/follow/ayushsi58964180?logo=twitter&style=for-the-badge" alt="ayushsi58964180" /></a> </p>
+<p align="left"> <a href="https://twitter.com/itspremsean" target="_blank"><img src="https://img.shields.io/twitter/follow/itspremsean?logo=twitter&style=for-the-badge" alt="itspremsean" /></a> </p>
 
 - 🔭 I’m currently  [![CodeTime Status](https://codetime.dev/api/widgets/status.svg?uid=37966&theme=light&style=minimal)](https://codetime.dev)
 
