@@ -48,11 +48,11 @@
 
 <hr>
 
-[![CodeTime Languages](https://codetime.dev/api/widgets/donut.svg?uid=37966&days=30&limit=6&theme=light)](https://codetime.dev)
+[![CodeTime Languages](https://codetime.dev/api/widgets/donut.svg?uid=37966&days=30&limit=6&theme=dark)](https://codetime.dev)
 
 
-[![CodeTime Trend](https://codetime.dev/api/widgets/trend.svg?uid=37966&days=90&theme=light)](https://codetime.dev)
+[![CodeTime Trend](https://codetime.dev/api/widgets/trend.svg?uid=37966&days=90&theme=dark)](https://codetime.dev)
 
-[![CodeTime Usage](https://codetime.dev/api/widgets/usage.svg?uid=37966&theme=light&style=minimal&range=30d)](https://codetime.dev)
+[![CodeTime Usage](https://codetime.dev/api/widgets/usage.svg?uid=37966&theme=dark&style=minimal&range=30d)](https://codetime.dev)
 
-[![CodeTime Activity Calendar](https://codetime.dev/api/widgets/calendar.svg?uid=37966&theme=light)](https://codetime.dev)
+[![CodeTime Activity Calendar](https://codetime.dev/api/widgets/calendar.svg?uid=37966&theme=dark)](https://codetime.dev)
