@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Prem Shandilya</h1>
-<h3 align="center">Founder / Director @TeknacityLbs</h3>
+<h3 align="center">Founder / Director @TeknacityLabs</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=demon-7&label=Profile%20views&color=0e75b6&style=flat" alt="demon-7" /> </p>
  
