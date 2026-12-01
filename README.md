@@ -12,7 +12,7 @@
 
 <p align="left"> <a href="https://twitter.com/itspremsean" target="_blank"><img src="https://img.shields.io/twitter/follow/itspremsean?logo=twitter&style=for-the-badge" alt="itspremsean" /></a> </p>
 
-- 🔭 I’m currently  [![CodeTime Status](https://codetime.dev/api/widgets/status.svg?uid=37966&theme=light&style=minimal)](https://codetime.dev)
+- 🔭 I’m currently  [![CodeTime Status](https://codetime.dev/api/widgets/status.svg?uid=37966&theme=dark&style=minimal)](https://codetime.dev)
 
 - 🌱 Expanding my skills with **React & LWC**
 
