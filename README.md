@@ -55,4 +55,4 @@
 
 [![CodeTime Usage](https://codetime.dev/api/widgets/usage.svg?uid=37966&theme=dark&style=minimal&range=30d)](https://codetime.dev)
 
-[![CodeTime Activity Calendar](https://codetime.dev/api/widgets/calendar.svg?uid=37966&theme=dark)](https://codetime.dev)
+
